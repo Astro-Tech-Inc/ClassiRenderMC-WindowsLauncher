@@ -1,0 +1,39 @@
+{
+  "name": "classilaunchermc",
+  "version": "1.0.0",
+  "description": "Classic launcher for ClassiRenderMC",
+  "main": "main.js",
+  "author": "Astro Tech Inc",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.astrotech.classilaunchermc",
+    "productName": "ClassiLauncherMC",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html",
+      "style.css",
+      "renderer.js"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "ClassiLauncherMC"
+    }
+  }
+}

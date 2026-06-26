@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ClassiLauncherMC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="launcher">
+    <section class="hero">
+      <div>
+        <h1>ClassiLauncherMC</h1>
+        <p>Classic launcher for ClassiRenderMC</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <label for="username">USERNAME</label>
+      <input id="username" maxlength="16" value="Player" placeholder="Player">
+
+      <button id="launch" class="primary">Launch ClassiRenderMC</button>
+      <button id="update">Update Files</button>
+      <button id="reinstall">Reinstall Python Environment</button>
+      <button id="folder">Open Game Folder</button>
+      <button id="quit" class="danger">Quit</button>
+
+      <div id="status">Ready.</div>
+
+      <p class="note">LAN is controlled inside the Escape menu in-game.</p>
+    </section>
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

@@ -1,0 +1,150 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #111318;
+  color: #f4f4f5;
+  font-family: "Segoe UI", Arial, sans-serif;
+  user-select: none;
+}
+
+.launcher {
+  width: 100vw;
+  height: 100vh;
+  padding: 24px;
+  background:
+    radial-gradient(circle at top left, rgba(86, 130, 255, 0.18), transparent 34%),
+    linear-gradient(135deg, #101216, #171a20);
+}
+
+.hero {
+  height: 120px;
+  border-radius: 18px;
+  padding: 26px 30px;
+  background:
+    linear-gradient(135deg, rgba(70, 130, 70, 0.95), rgba(42, 74, 52, 0.92)),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255,255,255,0.05) 0px,
+      rgba(255,255,255,0.05) 8px,
+      transparent 8px,
+      transparent 16px
+    );
+  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.28);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 900;
+  letter-spacing: -0.8px;
+}
+
+.hero p {
+  margin: 8px 0 0;
+  color: #d8e7d4;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.panel {
+  margin-top: 22px;
+  padding: 24px;
+  background: #1a1d24;
+  border: 1px solid #2a2f3a;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #c4cad4;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+input {
+  width: 100%;
+  height: 42px;
+  margin-bottom: 16px;
+  padding: 0 13px;
+  background: #12141a;
+  color: white;
+  border: 1px solid #343b4d;
+  border-radius: 12px;
+  outline: none;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+input:focus {
+  border-color: #6a90ff;
+}
+
+button {
+  width: 100%;
+  height: 44px;
+  margin: 5px 0;
+  background: #242936;
+  color: #f4f4f5;
+  border: 1px solid #343b4d;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2d3444;
+  border-color: #46506a;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.primary {
+  background: #4f7cff;
+  border-color: #6a90ff;
+  font-size: 14px;
+}
+
+.primary:hover {
+  background: #638bff;
+  border-color: #85a5ff;
+}
+
+.danger {
+  background: #2a1f24;
+  color: #ffb4c0;
+  border-color: #49303a;
+}
+
+.danger:hover {
+  background: #3a2630;
+  border-color: #67414e;
+}
+
+#status {
+  margin-top: 16px;
+  padding: 10px 14px;
+  background: #12141a;
+  color: #b8c0cc;
+  border: 1px solid #2a2f3a;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.note {
+  margin: 13px 0 0;
+  color: #6f7785;
+  font-size: 11px;
+  text-align: center;
+}
